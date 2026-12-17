@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "project": "Paper Kite",
+  "source": {
+    "revision": "A",
+    "branch": "main",
+    "scripts": {
+      "serve": "vite",
+      "build": "tsc && vite build",
+      "test": "vitest run"
+    }
+  },
+  "target": {
+    "revision": "B",
+    "branch": "main",
+    "scripts": {
+      "dev": "vite",
+      "build": "tsc && vite build",
+      "test": "vitest run"
+    }
+  },
+  "reports": [
+    {
+      "project": "Paper Kite",
+      "revision": "A",
+      "type": "tests",
+      "passed": true,
+      "count": 12
+    },
+    {
+      "project": "Paper Kite",
+      "revision": "A",
+      "type": "build",
+      "passed": true
+    },
+    {
+      "project": "Paper Kite",
+      "revision": "B",
+      "type": "build",
+      "passed": false,
+      "step": "TypeScript compilation"
+    }
+  ]
+}

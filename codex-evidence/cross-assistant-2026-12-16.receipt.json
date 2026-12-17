@@ -1,0 +1,30 @@
+{
+  "testDate": "2026-12-16",
+  "project": "HandoffDiff",
+  "source": "snap-e07b36ea-e037-4b63-a4cc-e6670be98bef",
+  "baselineSha256": "c9174ac402714950490adae2e7b0d3c86d015131718544567989f0fdb5f1e0ae",
+  "codex": {
+    "saveExit": 0,
+    "automaticClaims": 9,
+    "additionalClaims": 1
+  },
+  "claudeCode": {
+    "outcome": "account on hold",
+    "toolCalls": 0,
+    "exit": 1,
+    "version": "2.1.316"
+  },
+  "cursor": {
+    "exit": 0,
+    "markerPresent": true,
+    "availableModelVendors": [],
+    "buildUnverified": true,
+    "api": "1.147.0",
+    "host": "Cursor",
+    "resumeMarkdownSha256": "5b53929b430d5e2c9e051f81a96cd55e913467f49c7825766d59aa9a440a1e2d",
+    "target": "snap-f7ef0472-fc41-4bfb-880f-d809f1675f7e",
+    "evidenceJsonSha256": "181f063320e4018fa650964b334302ce511200f332eeed42f01ddf0a8b269db3",
+    "version": "3.34.14",
+    "approvalPresent": true
+  }
+}
