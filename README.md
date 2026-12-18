@@ -1,10 +1,24 @@
 # HandoffDiff
 
-**Verify before you resume.**
+[![Verify HandoffDiff](https://github.com/alwaysjeevanr/handoff-diff/actions/workflows/check.yml/badge.svg)](https://github.com/alwaysjeevanr/handoff-diff/actions/workflows/check.yml) · [Download v0.2.0](https://github.com/alwaysjeevanr/handoff-diff/releases/tag/v0.2.0) · [Assistant guide](docs/assistants.md)
 
-A handoff says to run `npm run serve`. Someone has since renamed the script. HandoffDiff shows what changed, which claims still have evidence, and what to double-check before starting a new AI session.
+**Verify before you resume.** HandoffDiff checks a saved AI handoff against your current checkout. In the Paper Kite demo, Codex saved `npm run serve`. By the time Cursor resumed, the script had moved to `npm run dev`. HandoffDiff flagged the old command and cited the matching script definition so the developer could review the replacement.
 
-## Switch between Codex, Claude Code and Cursor
+## Quick start
+
+With Git, Node.js 24 LTS and npm installed, install the packaged CLI from the GitHub release:
+
+```sh
+npm install --global https://github.com/alwaysjeevanr/handoff-diff/releases/download/v0.2.0/handoff-diff-0.2.0.tgz
+```
+
+1. Before leaving your project, run `handoffdiff save`.
+2. Open the same checkout and package in the next assistant and run `handoffdiff resume`.
+3. Review the changed claims and their evidence in the terminal, or run `handoffdiff open` for the browser view.
+
+The commands work with assistants that have local terminal access. HandoffDiff captures Git and npm evidence automatically. Test, build and release claims need separate records.
+
+## Install from source
 
 Install once from the HandoffDiff source directory with Git, Node.js 24 and npm. This links the CLI to your local build. Keep that directory in place. No registration or published package is required.
 
